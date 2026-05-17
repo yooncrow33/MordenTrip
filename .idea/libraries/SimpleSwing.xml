@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="SimpleSwing">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../SimpleSwing/out/artifacts/515_jar/SimpleSwing.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
